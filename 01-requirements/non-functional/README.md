@@ -6,13 +6,13 @@ Dokumen ini merangkum dan merinci seluruh Non-Functional Requirements (NFR) untu
 
 | Folder | Kategori | Cakupan ID SRS | Tambahan Usulan |
 |---|---|---|---|
-| [NFR-KZKS-001-KEAMANAN](./NFR-KZKS-001-KEAMANAN/nfr.md) | Keamanan & Privasi | `NFR-S1` s.d. `NFR-S6` | `NFR-S7`, `NFR-S8`, `NFR-S9` |
-| [NFR-KZKS-002-PERFORMA](./NFR-KZKS-002-PERFORMA/nfr.md) | Kinerja & Kapasitas | `NFR-P1`, `NFR-P2` | `NFR-P3`, `NFR-P4` |
-| [NFR-KZKS-003-KEGUNAAN](./NFR-KZKS-003-KEGUNAAN/nfr.md) | Kegunaan & Aksesibilitas | `NFR-U1` s.d. `NFR-U4` | — |
-| [NFR-KZKS-004-AKURASI-DAN-INTEGRITAS](./NFR-KZKS-004-AKURASI-DAN-INTEGRITAS/nfr.md) | Akurasi & Integritas Data | `NFR-A1` | `NFR-A2`, `NFR-A3` |
-| [NFR-KZKS-005-KEANDALAN-DAN-KETERSEDIAAN](./NFR-KZKS-005-KEANDALAN-DAN-KETERSEDIAAN/nfr.md) | Keandalan & Ketersediaan | `NFR-R1`, `NFR-R2` | `NFR-R3` |
-| [NFR-KZKS-006-PEMELIHARAAN](./NFR-KZKS-006-PEMELIHARAAN/nfr.md) | Pemeliharaan & Observabilitas | `NFR-M1`, `NFR-M2` | `NFR-M3`, `NFR-M4` |
-| [NFR-KZKS-007-KOMPATIBILITAS-DAN-LOKALISASI](./NFR-KZKS-007-KOMPATIBILITAS-DAN-LOKALISASI/nfr.md) | Kompatibilitas & Lokalisasi | `NFR-C1`, `NFR-L1` | — |
+| [NFR-KZKS-001-KEAMANAN](./NFR-KZKS-001-KEAMANAN/) | Keamanan & Privasi | `NFR-S1` s.d. `NFR-S6` | `NFR-S7`, `NFR-S8`, `NFR-S9` |
+| [NFR-KZKS-002-PERFORMA](./NFR-KZKS-002-PERFORMA/) | Kinerja & Kapasitas | `NFR-P1`, `NFR-P2` | `NFR-P3`, `NFR-P4` |
+| [NFR-KZKS-003-KEGUNAAN](./NFR-KZKS-003-KEGUNAAN/) | Kegunaan & Aksesibilitas | `NFR-U1` s.d. `NFR-U4` | — |
+| [NFR-KZKS-004-AKURASI-DAN-INTEGRITAS](./NFR-KZKS-004-AKURASI-DAN-INTEGRITAS/) | Akurasi & Integritas Data | `NFR-A1` | `NFR-A2`, `NFR-A3` |
+| [NFR-KZKS-005-KEANDALAN-DAN-KETERSEDIAAN](./NFR-KZKS-005-KEANDALAN-DAN-KETERSEDIAAN/) | Keandalan & Ketersediaan | `NFR-R1`, `NFR-R2` | `NFR-R3` |
+| [NFR-KZKS-006-PEMELIHARAAN](./NFR-KZKS-006-PEMELIHARAAN/) | Pemeliharaan & Observabilitas | `NFR-M1`, `NFR-M2` | `NFR-M3`, `NFR-M4` |
+| [NFR-KZKS-007-KOMPATIBILITAS-DAN-LOKALISASI](./NFR-KZKS-007-KOMPATIBILITAS-DAN-LOKALISASI/) | Kompatibilitas & Lokalisasi | `NFR-C1`, `NFR-L1` | — |
 
 ## Ringkasan Penelusuran (Traceability)
 

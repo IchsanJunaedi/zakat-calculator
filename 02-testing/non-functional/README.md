@@ -12,10 +12,10 @@ Dokumen ini merupakan indeks skenario pengujian non-fungsional untuk proyek **Ka
 
 | Folder | Kategori | Cakupan Skenario | NFR Terkait | Jumlah |
 |---|---|---|---|---|
-| [NFR-KZKS-001-KEAMANAN](./NFR-KZKS-001-KEAMANAN/test-scenario.md) | Keamanan & Privasi | `TS-S1` s.d. `TS-S9` | `NFR-S1` s.d. `NFR-S9` | 9 |
-| [NFR-KZKS-002-PERFORMA](./NFR-KZKS-002-PERFORMA/test-scenario.md) | Performa & Kapasitas | `TS-P1` s.d. `TS-P4` | `NFR-P1` s.d. `NFR-P4` | 4 |
-| [NFR-KZKS-003-KEGUNAAN](./NFR-KZKS-003-KEGUNAAN/test-scenario.md) | Kegunaan & Aksesibilitas | `TS-U1` s.d. `TS-U4` | `NFR-U1` s.d. `NFR-U4` | 4 |
-| [NFR-KZKS-004-AKURASI-DAN-INTEGRITAS](./NFR-KZKS-004-AKURASI-DAN-INTEGRITAS/test-scenario.md) | Akurasi & Integritas | `TS-A1` s.d. `TS-A3` | `NFR-A1` s.d. `NFR-A3` | 3 |
-| [NFR-KZKS-005-KEANDALAN-DAN-KETERSEDIAAN](./NFR-KZKS-005-KEANDALAN-DAN-KETERSEDIAAN/test-scenario.md) | Keandalan & Ketersediaan | `TS-R1` s.d. `TS-R3` | `NFR-R1` s.d. `NFR-R3` | 3 |
-| [NFR-KZKS-006-PEMELIHARAAN](./NFR-KZKS-006-PEMELIHARAAN/test-scenario.md) | Pemeliharaan & Observabilitas | `TS-M1` s.d. `TS-M4` | `NFR-M1` s.d. `NFR-M4` | 4 |
-| [NFR-KZKS-007-KOMPATIBILITAS-DAN-LOKALISASI](./NFR-KZKS-007-KOMPATIBILITAS-DAN-LOKALISASI/test-scenario.md) | Kompatibilitas & Lokalisasi | `TS-C1`, `TS-L1` | `NFR-C1`, `NFR-L1` | 2 |
+| [NFR-KZKS-001-KEAMANAN](./NFR-KZKS-001-KEAMANAN/) | Keamanan & Privasi | `TS-S1` s.d. `TS-S9` | `NFR-S1` s.d. `NFR-S9` | 9 |
+| [NFR-KZKS-002-PERFORMA](./NFR-KZKS-002-PERFORMA/) | Performa & Kapasitas | `TS-P1` s.d. `TS-P4` | `NFR-P1` s.d. `NFR-P4` | 4 |
+| [NFR-KZKS-003-KEGUNAAN](./NFR-KZKS-003-KEGUNAAN/) | Kegunaan & Aksesibilitas | `TS-U1` s.d. `TS-U4` | `NFR-U1` s.d. `NFR-U4` | 4 |
+| [NFR-KZKS-004-AKURASI-DAN-INTEGRITAS](./NFR-KZKS-004-AKURASI-DAN-INTEGRITAS/) | Akurasi & Integritas | `TS-A1` s.d. `TS-A3` | `NFR-A1` s.d. `NFR-A3` | 3 |
+| [NFR-KZKS-005-KEANDALAN-DAN-KETERSEDIAAN](./NFR-KZKS-005-KEANDALAN-DAN-KETERSEDIAAN/) | Keandalan & Ketersediaan | `TS-R1` s.d. `TS-R3` | `NFR-R1` s.d. `NFR-R3` | 3 |
+| [NFR-KZKS-006-PEMELIHARAAN](./NFR-KZKS-006-PEMELIHARAAN/) | Pemeliharaan & Observabilitas | `TS-M1` s.d. `TS-M4` | `NFR-M1` s.d. `NFR-M4` | 4 |
+| [NFR-KZKS-007-KOMPATIBILITAS-DAN-LOKALISASI](./NFR-KZKS-007-KOMPATIBILITAS-DAN-LOKALISASI/) | Kompatibilitas & Lokalisasi | `TS-C1`, `TS-L1` | `NFR-C1`, `NFR-L1` | 2 |
